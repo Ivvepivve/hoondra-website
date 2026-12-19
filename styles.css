@@ -103,9 +103,12 @@ main.landing-hero {
 }
 
 .store-action small {
-  display: block;
-  margin-top: 4px;
-  font-size: 12px;
+  display: table;
+  margin: 6px auto 0;
+  padding: 2px 8px;
+  border-radius: 6px;
+  background: #1a1716b3;
+  font-size: 13px;
 }
 
 .landing a:focus-visible {
