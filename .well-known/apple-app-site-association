@@ -1,0 +1,13 @@
+{
+  "applinks": {
+    "apps": [],
+    "details": [
+      {
+        "appID": "S7445AN459.com.ivvepivve.hoondra",
+        "appIDs": ["S7445AN459.com.ivvepivve.hoondra"],
+        "paths": ["/j/*", "/j"],
+        "components": [{ "/": "/j/*" }, { "/": "/j" }]
+      }
+    ]
+  }
+}
