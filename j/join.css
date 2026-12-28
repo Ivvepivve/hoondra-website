@@ -1,0 +1,16 @@
+.join h1 { text-align: center; }
+.join .lead { text-align: center; margin: 0 0 22px; font-size: 1.1em; }
+.code-box { margin: 0 auto 24px; padding: 18px 12px; max-width: 360px; border-radius: 22px; background: #fff; text-align: center; border: 1px solid rgb(0 0 0 / 10%); }
+.code-box small { display: block; font-size: .85em; opacity: .7; margin-bottom: 4px; }
+.code { font: 800 clamp(34px, 11vw, 48px)/1.1 ui-monospace, "SF Mono", Menlo, monospace; letter-spacing: .14em; }
+.btn { display: block; box-sizing: border-box; width: 100%; max-width: 420px; margin: 0 auto 12px; padding: 16px 20px; border: 0; border-radius: 999px; font: 700 1.05em/1.2 inherit; font-family: inherit; text-align: center; text-decoration: none; cursor: pointer; }
+.btn.primary { background: #ff6f5e; color: #fff; }
+.btn.secondary { background: rgb(255 255 255 / 85%); color: #000; border: 1px solid rgb(0 0 0 / 14%); }
+.steps { list-style: none; padding: 0; margin: 28px auto 0; max-width: 460px; counter-reset: step; }
+.steps li { counter-increment: step; margin: 0 0 22px; }
+.steps li > p { margin: 0 0 10px; }
+.steps li > p::before { content: counter(step); display: inline-grid; place-items: center; width: 28px; height: 28px; margin-right: 10px; border-radius: 50%; background: #000; color: #fff; font-weight: 700; font-size: .9em; }
+.divider { text-align: center; margin: 26px 0 6px; font-weight: 650; }
+.copied { text-align: center; min-height: 1.4em; margin: 0 0 8px; font-weight: 650; color: #1f7a4d; }
+.hidden { display: none; }
+.fineprint { text-align: center; font-size: .9em; opacity: .75; }
