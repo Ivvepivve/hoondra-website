@@ -14,7 +14,10 @@
   }
 
   document.getElementById("code").textContent = code;
-  document.getElementById("open-app").href = "com.ivvepivve.hoondra://join/" + code;
+  // A personal e-mail invitation's token goes along, so joining answers that very invitation.
+  var token = (params.get("i") || "").toLowerCase();
+  document.getElementById("open-app").href = "com.ivvepivve.hoondra://join/" + code +
+    (/^[0-9a-f]{32}$/.test(token) ? "?i=" + token : "");
 
   var note = document.getElementById("copied");
   function copy() {
